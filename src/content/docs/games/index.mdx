@@ -1,0 +1,88 @@
+---
+title: Game Library
+description: A curated catalog of 200 original, high-quality game concepts for the Reversegraviity site.
+---
+
+import games from '../../../data/games.json';
+
+# Game Library
+
+This page includes {games.length} original, high-quality game concepts with genres, platforms, and short pitches.
+
+<ul class="game-grid">
+  {games.map((game) => (
+    <li class="game-card" key={game.id}>
+      <div class="game-card__header">
+        <h2>{game.title}</h2>
+        <p class="game-card__meta">
+          <span>{game.genre}</span>
+          <span class="game-card__divider">•</span>
+          <span>{game.platforms.join(', ')}</span>
+        </p>
+      </div>
+      <p class="game-card__description">{game.description}</p>
+      <p class="game-card__tags">{game.tags.join(' • ')}</p>
+    </li>
+  ))}
+</ul>
+
+<style>{`
+  .game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 0;
+  }
+
+  .game-card {
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 16px;
+    padding: 1.5rem;
+    background: var(--sl-color-gray-7);
+    box-shadow: 0 14px 24px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .game-card__header h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    letter-spacing: 0.01em;
+  }
+
+  .game-card__meta {
+    margin: 0.35rem 0 0;
+    font-size: 0.9rem;
+    color: var(--sl-color-gray-3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .game-card__divider {
+    color: var(--sl-color-gray-4);
+  }
+
+  .game-card__description {
+    margin: 0;
+    color: var(--sl-color-gray-2);
+  }
+
+  .game-card__tags {
+    margin: 0;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--sl-color-accent-high);
+  }
+
+  @media (max-width: 600px) {
+    .game-card {
+      padding: 1.25rem;
+    }
+  }
+`}</style>

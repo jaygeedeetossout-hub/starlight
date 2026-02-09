@@ -1,0 +1,3066 @@
+[
+  {
+    "id": "game-001",
+    "title": "Aether Forge",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Single-player",
+      "Controller Support",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players explore interconnected regions and unlock traversal abilities. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-002",
+    "title": "Aether Odyssey",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Single-player",
+      "Narrative Focus",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players command a specialist squad in grid-based missions. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-003",
+    "title": "Aether Run",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Single-player",
+      "Procedural Levels",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players build, optimize, and automate production lines. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-004",
+    "title": "Aether Citadel",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Single-player",
+      "Open Zones",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players solve environmental puzzles to open new pathways. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-005",
+    "title": "Aether Drift",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Single-player",
+      "Crafting",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players draft abilities and chain combos to adapt on the fly. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-006",
+    "title": "Aether Frontier",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Single-player",
+      "Base Building",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players infiltrate fortified zones using gadgets and disguises. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-007",
+    "title": "Aether Symphony",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Single-player",
+      "Tactical Combat",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players scavenge, craft, and fortify a mobile base. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-008",
+    "title": "Aether Protocol",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Single-player",
+      "Stealth",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players shape relationships through dialogue and choices. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-009",
+    "title": "Aether Tide",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Single-player",
+      "Exploration",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players chart unmarked territories and discover hidden biomes. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-010",
+    "title": "Aether Spire",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Single-player",
+      "Accessibility Options",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players manage a growing settlement with shifting priorities. The core twist is that dynamic weather reshapes routes and enemy tactics, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-011",
+    "title": "Crimson Forge",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Co-op",
+      "Controller Support",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players explore interconnected regions and unlock traversal abilities. The core twist is that factions remember every decision and trade differently, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-012",
+    "title": "Crimson Odyssey",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Co-op",
+      "Narrative Focus",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players command a specialist squad in grid-based missions. The core twist is that factions remember every decision and trade differently, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-013",
+    "title": "Crimson Run",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Co-op",
+      "Procedural Levels",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players build, optimize, and automate production lines. The core twist is that factions remember every decision and trade differently, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-014",
+    "title": "Crimson Citadel",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Co-op",
+      "Open Zones",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players solve environmental puzzles to open new pathways. The core twist is that factions remember every decision and trade differently, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-015",
+    "title": "Crimson Drift",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Co-op",
+      "Crafting",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players draft abilities and chain combos to adapt on the fly. The core twist is that factions remember every decision and trade differently, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-016",
+    "title": "Crimson Frontier",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Co-op",
+      "Base Building",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players infiltrate fortified zones using gadgets and disguises. The core twist is that factions remember every decision and trade differently, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-017",
+    "title": "Crimson Symphony",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Co-op",
+      "Tactical Combat",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players scavenge, craft, and fortify a mobile base. The core twist is that factions remember every decision and trade differently, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-018",
+    "title": "Crimson Protocol",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Co-op",
+      "Stealth",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players shape relationships through dialogue and choices. The core twist is that factions remember every decision and trade differently, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-019",
+    "title": "Crimson Tide",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Co-op",
+      "Exploration",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players chart unmarked territories and discover hidden biomes. The core twist is that factions remember every decision and trade differently, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-020",
+    "title": "Crimson Spire",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Co-op",
+      "Accessibility Options",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players manage a growing settlement with shifting priorities. The core twist is that factions remember every decision and trade differently, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-021",
+    "title": "Verdant Forge",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "PvE",
+      "Controller Support",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players explore interconnected regions and unlock traversal abilities. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-022",
+    "title": "Verdant Odyssey",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "PvE",
+      "Narrative Focus",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players command a specialist squad in grid-based missions. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-023",
+    "title": "Verdant Run",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "PvE",
+      "Procedural Levels",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players build, optimize, and automate production lines. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-024",
+    "title": "Verdant Citadel",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "PvE",
+      "Open Zones",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players solve environmental puzzles to open new pathways. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-025",
+    "title": "Verdant Drift",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "PvE",
+      "Crafting",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players draft abilities and chain combos to adapt on the fly. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-026",
+    "title": "Verdant Frontier",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "PvE",
+      "Base Building",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players infiltrate fortified zones using gadgets and disguises. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-027",
+    "title": "Verdant Symphony",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "PvE",
+      "Tactical Combat",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players scavenge, craft, and fortify a mobile base. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-028",
+    "title": "Verdant Protocol",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "PvE",
+      "Stealth",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players shape relationships through dialogue and choices. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-029",
+    "title": "Verdant Tide",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "PvE",
+      "Exploration",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players chart unmarked territories and discover hidden biomes. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-030",
+    "title": "Verdant Spire",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "PvE",
+      "Accessibility Options",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players manage a growing settlement with shifting priorities. The core twist is that a synchronized soundtrack alters enemy behavior, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-031",
+    "title": "Obsidian Forge",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Controller Support",
+      "Controller Support",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players explore interconnected regions and unlock traversal abilities. The core twist is that time rewinds on failure, but memories remain, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-032",
+    "title": "Obsidian Odyssey",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Controller Support",
+      "Narrative Focus",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players command a specialist squad in grid-based missions. The core twist is that time rewinds on failure, but memories remain, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-033",
+    "title": "Obsidian Run",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Controller Support",
+      "Procedural Levels",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players build, optimize, and automate production lines. The core twist is that time rewinds on failure, but memories remain, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-034",
+    "title": "Obsidian Citadel",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Controller Support",
+      "Open Zones",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players solve environmental puzzles to open new pathways. The core twist is that time rewinds on failure, but memories remain, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-035",
+    "title": "Obsidian Drift",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Controller Support",
+      "Crafting",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players draft abilities and chain combos to adapt on the fly. The core twist is that time rewinds on failure, but memories remain, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-036",
+    "title": "Obsidian Frontier",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Controller Support",
+      "Base Building",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players infiltrate fortified zones using gadgets and disguises. The core twist is that time rewinds on failure, but memories remain, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-037",
+    "title": "Obsidian Symphony",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Controller Support",
+      "Tactical Combat",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players scavenge, craft, and fortify a mobile base. The core twist is that time rewinds on failure, but memories remain, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-038",
+    "title": "Obsidian Protocol",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Controller Support",
+      "Stealth",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players shape relationships through dialogue and choices. The core twist is that time rewinds on failure, but memories remain, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-039",
+    "title": "Obsidian Tide",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Controller Support",
+      "Exploration",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players chart unmarked territories and discover hidden biomes. The core twist is that time rewinds on failure, but memories remain, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-040",
+    "title": "Obsidian Spire",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Controller Support",
+      "Accessibility Options",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players manage a growing settlement with shifting priorities. The core twist is that time rewinds on failure, but memories remain, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-041",
+    "title": "Solar Forge",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Controller Support",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players explore interconnected regions and unlock traversal abilities. The core twist is that gravity shifts each region's rules of movement, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-042",
+    "title": "Solar Odyssey",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Narrative Focus",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players command a specialist squad in grid-based missions. The core twist is that gravity shifts each region's rules of movement, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-043",
+    "title": "Solar Run",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Procedural Levels",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players build, optimize, and automate production lines. The core twist is that gravity shifts each region's rules of movement, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-044",
+    "title": "Solar Citadel",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Open Zones",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players solve environmental puzzles to open new pathways. The core twist is that gravity shifts each region's rules of movement, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-045",
+    "title": "Solar Drift",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Crafting",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players draft abilities and chain combos to adapt on the fly. The core twist is that gravity shifts each region's rules of movement, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-046",
+    "title": "Solar Frontier",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Base Building",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players infiltrate fortified zones using gadgets and disguises. The core twist is that gravity shifts each region's rules of movement, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-047",
+    "title": "Solar Symphony",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Tactical Combat",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players scavenge, craft, and fortify a mobile base. The core twist is that gravity shifts each region's rules of movement, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-048",
+    "title": "Solar Protocol",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Stealth",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players shape relationships through dialogue and choices. The core twist is that gravity shifts each region's rules of movement, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-049",
+    "title": "Solar Tide",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Exploration",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players chart unmarked territories and discover hidden biomes. The core twist is that gravity shifts each region's rules of movement, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-050",
+    "title": "Solar Spire",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Narrative Focus",
+      "Accessibility Options",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players manage a growing settlement with shifting priorities. The core twist is that gravity shifts each region's rules of movement, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-051",
+    "title": "Lunar Forge",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Controller Support",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players explore interconnected regions and unlock traversal abilities. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-052",
+    "title": "Lunar Odyssey",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Narrative Focus",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players command a specialist squad in grid-based missions. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-053",
+    "title": "Lunar Run",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Procedural Levels",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players build, optimize, and automate production lines. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-054",
+    "title": "Lunar Citadel",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Open Zones",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players solve environmental puzzles to open new pathways. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-055",
+    "title": "Lunar Drift",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Crafting",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players draft abilities and chain combos to adapt on the fly. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-056",
+    "title": "Lunar Frontier",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Base Building",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players infiltrate fortified zones using gadgets and disguises. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-057",
+    "title": "Lunar Symphony",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Tactical Combat",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players scavenge, craft, and fortify a mobile base. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-058",
+    "title": "Lunar Protocol",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Stealth",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players shape relationships through dialogue and choices. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-059",
+    "title": "Lunar Tide",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Exploration",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players chart unmarked territories and discover hidden biomes. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-060",
+    "title": "Lunar Spire",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Procedural Levels",
+      "Accessibility Options",
+      "Co-op"
+    ],
+    "description": "A Racing where players manage a growing settlement with shifting priorities. The core twist is that procedural dungeons hide handcrafted story encounters, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-061",
+    "title": "Tempest Forge",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Open Zones",
+      "Controller Support",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players explore interconnected regions and unlock traversal abilities. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-062",
+    "title": "Tempest Odyssey",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Open Zones",
+      "Narrative Focus",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players command a specialist squad in grid-based missions. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-063",
+    "title": "Tempest Run",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Open Zones",
+      "Procedural Levels",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players build, optimize, and automate production lines. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-064",
+    "title": "Tempest Citadel",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Open Zones",
+      "Open Zones",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players solve environmental puzzles to open new pathways. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-065",
+    "title": "Tempest Drift",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Open Zones",
+      "Crafting",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players draft abilities and chain combos to adapt on the fly. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-066",
+    "title": "Tempest Frontier",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Open Zones",
+      "Base Building",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players infiltrate fortified zones using gadgets and disguises. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-067",
+    "title": "Tempest Symphony",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Open Zones",
+      "Tactical Combat",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players scavenge, craft, and fortify a mobile base. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-068",
+    "title": "Tempest Protocol",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Open Zones",
+      "Stealth",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players shape relationships through dialogue and choices. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-069",
+    "title": "Tempest Tide",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Open Zones",
+      "Exploration",
+      "Co-op"
+    ],
+    "description": "A Racing where players chart unmarked territories and discover hidden biomes. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-070",
+    "title": "Tempest Spire",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Open Zones",
+      "Accessibility Options",
+      "PvE"
+    ],
+    "description": "A Fighting where players manage a growing settlement with shifting priorities. The core twist is that a reputation system unlocks alternate mission outcomes, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-071",
+    "title": "Nebula Forge",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Crafting",
+      "Controller Support",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players explore interconnected regions and unlock traversal abilities. The core twist is that modular tools can be combined into new mechanics, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-072",
+    "title": "Nebula Odyssey",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Crafting",
+      "Narrative Focus",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players command a specialist squad in grid-based missions. The core twist is that modular tools can be combined into new mechanics, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-073",
+    "title": "Nebula Run",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Crafting",
+      "Procedural Levels",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players build, optimize, and automate production lines. The core twist is that modular tools can be combined into new mechanics, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-074",
+    "title": "Nebula Citadel",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Crafting",
+      "Open Zones",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players solve environmental puzzles to open new pathways. The core twist is that modular tools can be combined into new mechanics, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-075",
+    "title": "Nebula Drift",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Crafting",
+      "Crafting",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players draft abilities and chain combos to adapt on the fly. The core twist is that modular tools can be combined into new mechanics, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-076",
+    "title": "Nebula Frontier",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Crafting",
+      "Base Building",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players infiltrate fortified zones using gadgets and disguises. The core twist is that modular tools can be combined into new mechanics, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-077",
+    "title": "Nebula Symphony",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Crafting",
+      "Tactical Combat",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players scavenge, craft, and fortify a mobile base. The core twist is that modular tools can be combined into new mechanics, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-078",
+    "title": "Nebula Protocol",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Crafting",
+      "Stealth",
+      "Co-op"
+    ],
+    "description": "A Racing where players shape relationships through dialogue and choices. The core twist is that modular tools can be combined into new mechanics, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-079",
+    "title": "Nebula Tide",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Crafting",
+      "Exploration",
+      "PvE"
+    ],
+    "description": "A Fighting where players chart unmarked territories and discover hidden biomes. The core twist is that modular tools can be combined into new mechanics, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-080",
+    "title": "Nebula Spire",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Crafting",
+      "Accessibility Options",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players manage a growing settlement with shifting priorities. The core twist is that modular tools can be combined into new mechanics, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-081",
+    "title": "Iron Forge",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Base Building",
+      "Controller Support",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players explore interconnected regions and unlock traversal abilities. The core twist is that ecosystems evolve based on player intervention, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-082",
+    "title": "Iron Odyssey",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Base Building",
+      "Narrative Focus",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players command a specialist squad in grid-based missions. The core twist is that ecosystems evolve based on player intervention, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-083",
+    "title": "Iron Run",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Base Building",
+      "Procedural Levels",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players build, optimize, and automate production lines. The core twist is that ecosystems evolve based on player intervention, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-084",
+    "title": "Iron Citadel",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Base Building",
+      "Open Zones",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players solve environmental puzzles to open new pathways. The core twist is that ecosystems evolve based on player intervention, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-085",
+    "title": "Iron Drift",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Base Building",
+      "Crafting",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players draft abilities and chain combos to adapt on the fly. The core twist is that ecosystems evolve based on player intervention, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-086",
+    "title": "Iron Frontier",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Base Building",
+      "Base Building",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players infiltrate fortified zones using gadgets and disguises. The core twist is that ecosystems evolve based on player intervention, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-087",
+    "title": "Iron Symphony",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Base Building",
+      "Tactical Combat",
+      "Co-op"
+    ],
+    "description": "A Racing where players scavenge, craft, and fortify a mobile base. The core twist is that ecosystems evolve based on player intervention, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-088",
+    "title": "Iron Protocol",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Base Building",
+      "Stealth",
+      "PvE"
+    ],
+    "description": "A Fighting where players shape relationships through dialogue and choices. The core twist is that ecosystems evolve based on player intervention, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-089",
+    "title": "Iron Tide",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Base Building",
+      "Exploration",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players chart unmarked territories and discover hidden biomes. The core twist is that ecosystems evolve based on player intervention, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-090",
+    "title": "Iron Spire",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Base Building",
+      "Accessibility Options",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players manage a growing settlement with shifting priorities. The core twist is that ecosystems evolve based on player intervention, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-091",
+    "title": "Ivory Forge",
+    "genre": "Open-World Exploration",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Controller Support",
+      "Dynamic World"
+    ],
+    "description": "A Open-World Exploration where players explore interconnected regions and unlock traversal abilities. The core twist is that a dual-world map lets actions echo across realities, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-092",
+    "title": "Ivory Odyssey",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Narrative Focus",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players command a specialist squad in grid-based missions. The core twist is that a dual-world map lets actions echo across realities, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-093",
+    "title": "Ivory Run",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Procedural Levels",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players build, optimize, and automate production lines. The core twist is that a dual-world map lets actions echo across realities, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-094",
+    "title": "Ivory Citadel",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Open Zones",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players solve environmental puzzles to open new pathways. The core twist is that a dual-world map lets actions echo across realities, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-095",
+    "title": "Ivory Drift",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Crafting",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players draft abilities and chain combos to adapt on the fly. The core twist is that a dual-world map lets actions echo across realities, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-096",
+    "title": "Ivory Frontier",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Base Building",
+      "Co-op"
+    ],
+    "description": "A Racing where players infiltrate fortified zones using gadgets and disguises. The core twist is that a dual-world map lets actions echo across realities, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-097",
+    "title": "Ivory Symphony",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Tactical Combat",
+      "PvE"
+    ],
+    "description": "A Fighting where players scavenge, craft, and fortify a mobile base. The core twist is that a dual-world map lets actions echo across realities, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-098",
+    "title": "Ivory Protocol",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Stealth",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players shape relationships through dialogue and choices. The core twist is that a dual-world map lets actions echo across realities, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-099",
+    "title": "Ivory Tide",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Exploration",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players chart unmarked territories and discover hidden biomes. The core twist is that a dual-world map lets actions echo across realities, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-100",
+    "title": "Ivory Spire",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Tactical Combat",
+      "Accessibility Options",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players manage a growing settlement with shifting priorities. The core twist is that a dual-world map lets actions echo across realities, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-101",
+    "title": "Echo Forge",
+    "genre": "City Builder",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Stealth",
+      "Controller Support",
+      "Modular Gear"
+    ],
+    "description": "A City Builder where players explore interconnected regions and unlock traversal abilities. The core twist is that stealth and combat blend through a noise economy, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-102",
+    "title": "Echo Odyssey",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Stealth",
+      "Narrative Focus",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players command a specialist squad in grid-based missions. The core twist is that stealth and combat blend through a noise economy, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-103",
+    "title": "Echo Run",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Stealth",
+      "Procedural Levels",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players build, optimize, and automate production lines. The core twist is that stealth and combat blend through a noise economy, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-104",
+    "title": "Echo Citadel",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Stealth",
+      "Open Zones",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players solve environmental puzzles to open new pathways. The core twist is that stealth and combat blend through a noise economy, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-105",
+    "title": "Echo Drift",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Stealth",
+      "Crafting",
+      "Co-op"
+    ],
+    "description": "A Racing where players draft abilities and chain combos to adapt on the fly. The core twist is that stealth and combat blend through a noise economy, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-106",
+    "title": "Echo Frontier",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Stealth",
+      "Base Building",
+      "PvE"
+    ],
+    "description": "A Fighting where players infiltrate fortified zones using gadgets and disguises. The core twist is that stealth and combat blend through a noise economy, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-107",
+    "title": "Echo Symphony",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Stealth",
+      "Tactical Combat",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players scavenge, craft, and fortify a mobile base. The core twist is that stealth and combat blend through a noise economy, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-108",
+    "title": "Echo Protocol",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Stealth",
+      "Stealth",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players shape relationships through dialogue and choices. The core twist is that stealth and combat blend through a noise economy, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-109",
+    "title": "Echo Tide",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Stealth",
+      "Exploration",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players chart unmarked territories and discover hidden biomes. The core twist is that stealth and combat blend through a noise economy, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-110",
+    "title": "Echo Spire",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Stealth",
+      "Accessibility Options",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players manage a growing settlement with shifting priorities. The core twist is that stealth and combat blend through a noise economy, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-111",
+    "title": "Radiant Forge",
+    "genre": "Rhythm Action",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Exploration",
+      "Controller Support",
+      "Resource Management"
+    ],
+    "description": "A Rhythm Action where players explore interconnected regions and unlock traversal abilities. The core twist is that an energy grid ties every ability to strategic power flow, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-112",
+    "title": "Radiant Odyssey",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Exploration",
+      "Narrative Focus",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players command a specialist squad in grid-based missions. The core twist is that an energy grid ties every ability to strategic power flow, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-113",
+    "title": "Radiant Run",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Exploration",
+      "Procedural Levels",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players build, optimize, and automate production lines. The core twist is that an energy grid ties every ability to strategic power flow, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-114",
+    "title": "Radiant Citadel",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Exploration",
+      "Open Zones",
+      "Co-op"
+    ],
+    "description": "A Racing where players solve environmental puzzles to open new pathways. The core twist is that an energy grid ties every ability to strategic power flow, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-115",
+    "title": "Radiant Drift",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Exploration",
+      "Crafting",
+      "PvE"
+    ],
+    "description": "A Fighting where players draft abilities and chain combos to adapt on the fly. The core twist is that an energy grid ties every ability to strategic power flow, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-116",
+    "title": "Radiant Frontier",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Exploration",
+      "Base Building",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players infiltrate fortified zones using gadgets and disguises. The core twist is that an energy grid ties every ability to strategic power flow, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-117",
+    "title": "Radiant Symphony",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Exploration",
+      "Tactical Combat",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players scavenge, craft, and fortify a mobile base. The core twist is that an energy grid ties every ability to strategic power flow, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-118",
+    "title": "Radiant Protocol",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Exploration",
+      "Stealth",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players shape relationships through dialogue and choices. The core twist is that an energy grid ties every ability to strategic power flow, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-119",
+    "title": "Radiant Tide",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Exploration",
+      "Exploration",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players chart unmarked territories and discover hidden biomes. The core twist is that an energy grid ties every ability to strategic power flow, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-120",
+    "title": "Radiant Spire",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Exploration",
+      "Accessibility Options",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players manage a growing settlement with shifting priorities. The core twist is that an energy grid ties every ability to strategic power flow, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-121",
+    "title": "Silent Forge",
+    "genre": "Immersive Sim",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Controller Support",
+      "Cinematic Story"
+    ],
+    "description": "A Immersive Sim where players explore interconnected regions and unlock traversal abilities. The core twist is that NPC companions learn tactics from player behavior, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-122",
+    "title": "Silent Odyssey",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Narrative Focus",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players command a specialist squad in grid-based missions. The core twist is that NPC companions learn tactics from player behavior, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-123",
+    "title": "Silent Run",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Procedural Levels",
+      "Co-op"
+    ],
+    "description": "A Racing where players build, optimize, and automate production lines. The core twist is that NPC companions learn tactics from player behavior, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-124",
+    "title": "Silent Citadel",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Open Zones",
+      "PvE"
+    ],
+    "description": "A Fighting where players solve environmental puzzles to open new pathways. The core twist is that NPC companions learn tactics from player behavior, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-125",
+    "title": "Silent Drift",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Crafting",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players draft abilities and chain combos to adapt on the fly. The core twist is that NPC companions learn tactics from player behavior, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-126",
+    "title": "Silent Frontier",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Base Building",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players infiltrate fortified zones using gadgets and disguises. The core twist is that NPC companions learn tactics from player behavior, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-127",
+    "title": "Silent Symphony",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Tactical Combat",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players scavenge, craft, and fortify a mobile base. The core twist is that NPC companions learn tactics from player behavior, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-128",
+    "title": "Silent Protocol",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Stealth",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players shape relationships through dialogue and choices. The core twist is that NPC companions learn tactics from player behavior, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-129",
+    "title": "Silent Tide",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Exploration",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players chart unmarked territories and discover hidden biomes. The core twist is that NPC companions learn tactics from player behavior, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-130",
+    "title": "Silent Spire",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Accessibility Options",
+      "Accessibility Options",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players manage a growing settlement with shifting priorities. The core twist is that NPC companions learn tactics from player behavior, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-131",
+    "title": "Frost Forge",
+    "genre": "Turn-Based RPG",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Controller Support",
+      "Single-player"
+    ],
+    "description": "A Turn-Based RPG where players explore interconnected regions and unlock traversal abilities. The core twist is that hazards spread like wildfires unless contained, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-132",
+    "title": "Frost Odyssey",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Narrative Focus",
+      "Co-op"
+    ],
+    "description": "A Racing where players command a specialist squad in grid-based missions. The core twist is that hazards spread like wildfires unless contained, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-133",
+    "title": "Frost Run",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Procedural Levels",
+      "PvE"
+    ],
+    "description": "A Fighting where players build, optimize, and automate production lines. The core twist is that hazards spread like wildfires unless contained, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-134",
+    "title": "Frost Citadel",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Open Zones",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players solve environmental puzzles to open new pathways. The core twist is that hazards spread like wildfires unless contained, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-135",
+    "title": "Frost Drift",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Crafting",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players draft abilities and chain combos to adapt on the fly. The core twist is that hazards spread like wildfires unless contained, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-136",
+    "title": "Frost Frontier",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Base Building",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players infiltrate fortified zones using gadgets and disguises. The core twist is that hazards spread like wildfires unless contained, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-137",
+    "title": "Frost Symphony",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Tactical Combat",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players scavenge, craft, and fortify a mobile base. The core twist is that hazards spread like wildfires unless contained, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-138",
+    "title": "Frost Protocol",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Stealth",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players shape relationships through dialogue and choices. The core twist is that hazards spread like wildfires unless contained, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-139",
+    "title": "Frost Tide",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Exploration",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players chart unmarked territories and discover hidden biomes. The core twist is that hazards spread like wildfires unless contained, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-140",
+    "title": "Frost Spire",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "New Game Plus",
+      "Accessibility Options",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players manage a growing settlement with shifting priorities. The core twist is that hazards spread like wildfires unless contained, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-141",
+    "title": "Ember Forge",
+    "genre": "Racing",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Controller Support",
+      "Co-op"
+    ],
+    "description": "A Racing where players explore interconnected regions and unlock traversal abilities. The core twist is that a crafting tree branches based on moral alignment, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-142",
+    "title": "Ember Odyssey",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Narrative Focus",
+      "PvE"
+    ],
+    "description": "A Fighting where players command a specialist squad in grid-based missions. The core twist is that a crafting tree branches based on moral alignment, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-143",
+    "title": "Ember Run",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Procedural Levels",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players build, optimize, and automate production lines. The core twist is that a crafting tree branches based on moral alignment, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-144",
+    "title": "Ember Citadel",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Open Zones",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players solve environmental puzzles to open new pathways. The core twist is that a crafting tree branches based on moral alignment, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-145",
+    "title": "Ember Drift",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Crafting",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players draft abilities and chain combos to adapt on the fly. The core twist is that a crafting tree branches based on moral alignment, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-146",
+    "title": "Ember Frontier",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Base Building",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players infiltrate fortified zones using gadgets and disguises. The core twist is that a crafting tree branches based on moral alignment, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-147",
+    "title": "Ember Symphony",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Tactical Combat",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players scavenge, craft, and fortify a mobile base. The core twist is that a crafting tree branches based on moral alignment, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-148",
+    "title": "Ember Protocol",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Stealth",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players shape relationships through dialogue and choices. The core twist is that a crafting tree branches based on moral alignment, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-149",
+    "title": "Ember Tide",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Exploration",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players chart unmarked territories and discover hidden biomes. The core twist is that a crafting tree branches based on moral alignment, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-150",
+    "title": "Ember Spire",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Photo Mode",
+      "Accessibility Options",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players manage a growing settlement with shifting priorities. The core twist is that a crafting tree branches based on moral alignment, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-151",
+    "title": "Arc Forge",
+    "genre": "Fighting",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Controller Support",
+      "PvE"
+    ],
+    "description": "A Fighting where players explore interconnected regions and unlock traversal abilities. The core twist is that boss fights are solved through pattern disruption, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-152",
+    "title": "Arc Odyssey",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Narrative Focus",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players command a specialist squad in grid-based missions. The core twist is that boss fights are solved through pattern disruption, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-153",
+    "title": "Arc Run",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Procedural Levels",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players build, optimize, and automate production lines. The core twist is that boss fights are solved through pattern disruption, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-154",
+    "title": "Arc Citadel",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Open Zones",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players solve environmental puzzles to open new pathways. The core twist is that boss fights are solved through pattern disruption, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-155",
+    "title": "Arc Drift",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Crafting",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players draft abilities and chain combos to adapt on the fly. The core twist is that boss fights are solved through pattern disruption, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-156",
+    "title": "Arc Frontier",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Base Building",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players infiltrate fortified zones using gadgets and disguises. The core twist is that boss fights are solved through pattern disruption, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-157",
+    "title": "Arc Symphony",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Tactical Combat",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players scavenge, craft, and fortify a mobile base. The core twist is that boss fights are solved through pattern disruption, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-158",
+    "title": "Arc Protocol",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Stealth",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players shape relationships through dialogue and choices. The core twist is that boss fights are solved through pattern disruption, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-159",
+    "title": "Arc Tide",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Exploration",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players chart unmarked territories and discover hidden biomes. The core twist is that boss fights are solved through pattern disruption, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-160",
+    "title": "Arc Spire",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Skill Trees",
+      "Accessibility Options",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players manage a growing settlement with shifting priorities. The core twist is that boss fights are solved through pattern disruption, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-161",
+    "title": "Hollow Forge",
+    "genre": "Platformer",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Controller Support",
+      "Controller Support"
+    ],
+    "description": "A Platformer where players explore interconnected regions and unlock traversal abilities. The core twist is that a day-night cycle flips objectives and available routes, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-162",
+    "title": "Hollow Odyssey",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Narrative Focus",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players command a specialist squad in grid-based missions. The core twist is that a day-night cycle flips objectives and available routes, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-163",
+    "title": "Hollow Run",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Procedural Levels",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players build, optimize, and automate production lines. The core twist is that a day-night cycle flips objectives and available routes, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-164",
+    "title": "Hollow Citadel",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Open Zones",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players solve environmental puzzles to open new pathways. The core twist is that a day-night cycle flips objectives and available routes, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-165",
+    "title": "Hollow Drift",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Crafting",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players draft abilities and chain combos to adapt on the fly. The core twist is that a day-night cycle flips objectives and available routes, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-166",
+    "title": "Hollow Frontier",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Base Building",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players infiltrate fortified zones using gadgets and disguises. The core twist is that a day-night cycle flips objectives and available routes, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-167",
+    "title": "Hollow Symphony",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Tactical Combat",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players scavenge, craft, and fortify a mobile base. The core twist is that a day-night cycle flips objectives and available routes, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-168",
+    "title": "Hollow Protocol",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Stealth",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players shape relationships through dialogue and choices. The core twist is that a day-night cycle flips objectives and available routes, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-169",
+    "title": "Hollow Tide",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Exploration",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players chart unmarked territories and discover hidden biomes. The core twist is that a day-night cycle flips objectives and available routes, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-170",
+    "title": "Hollow Spire",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Dynamic World",
+      "Accessibility Options",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players manage a growing settlement with shifting priorities. The core twist is that a day-night cycle flips objectives and available routes, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-171",
+    "title": "Riven Forge",
+    "genre": "Tower Defense",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Controller Support",
+      "Narrative Focus"
+    ],
+    "description": "A Tower Defense where players explore interconnected regions and unlock traversal abilities. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-172",
+    "title": "Riven Odyssey",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Narrative Focus",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players command a specialist squad in grid-based missions. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-173",
+    "title": "Riven Run",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Procedural Levels",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players build, optimize, and automate production lines. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-174",
+    "title": "Riven Citadel",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Open Zones",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players solve environmental puzzles to open new pathways. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-175",
+    "title": "Riven Drift",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Crafting",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players draft abilities and chain combos to adapt on the fly. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-176",
+    "title": "Riven Frontier",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Base Building",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players infiltrate fortified zones using gadgets and disguises. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-177",
+    "title": "Riven Symphony",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Tactical Combat",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players scavenge, craft, and fortify a mobile base. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-178",
+    "title": "Riven Protocol",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Stealth",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players shape relationships through dialogue and choices. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-179",
+    "title": "Riven Tide",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Exploration",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players chart unmarked territories and discover hidden biomes. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-180",
+    "title": "Riven Spire",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Modular Gear",
+      "Accessibility Options",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players manage a growing settlement with shifting priorities. The core twist is that vehicles are assembled mid-run from scavenged parts, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-181",
+    "title": "Amber Forge",
+    "genre": "Survival Crafting",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Resource Management",
+      "Controller Support",
+      "Procedural Levels"
+    ],
+    "description": "A Survival Crafting where players explore interconnected regions and unlock traversal abilities. The core twist is that player-created landmarks become fast-travel anchors, delivering a high-stakes and reactive experience."
+  },
+  {
+    "id": "game-182",
+    "title": "Amber Odyssey",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Resource Management",
+      "Narrative Focus",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players command a specialist squad in grid-based missions. The core twist is that player-created landmarks become fast-travel anchors, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-183",
+    "title": "Amber Run",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Resource Management",
+      "Procedural Levels",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players build, optimize, and automate production lines. The core twist is that player-created landmarks become fast-travel anchors, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-184",
+    "title": "Amber Citadel",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Resource Management",
+      "Open Zones",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players solve environmental puzzles to open new pathways. The core twist is that player-created landmarks become fast-travel anchors, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-185",
+    "title": "Amber Drift",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Resource Management",
+      "Crafting",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players draft abilities and chain combos to adapt on the fly. The core twist is that player-created landmarks become fast-travel anchors, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-186",
+    "title": "Amber Frontier",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Resource Management",
+      "Base Building",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players infiltrate fortified zones using gadgets and disguises. The core twist is that player-created landmarks become fast-travel anchors, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-187",
+    "title": "Amber Symphony",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Resource Management",
+      "Tactical Combat",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players scavenge, craft, and fortify a mobile base. The core twist is that player-created landmarks become fast-travel anchors, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-188",
+    "title": "Amber Protocol",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Resource Management",
+      "Stealth",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players shape relationships through dialogue and choices. The core twist is that player-created landmarks become fast-travel anchors, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-189",
+    "title": "Amber Tide",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Resource Management",
+      "Exploration",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players chart unmarked territories and discover hidden biomes. The core twist is that player-created landmarks become fast-travel anchors, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-190",
+    "title": "Amber Spire",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Resource Management",
+      "Accessibility Options",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players manage a growing settlement with shifting priorities. The core twist is that player-created landmarks become fast-travel anchors, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-191",
+    "title": "Atlas Forge",
+    "genre": "Space Sim",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Controller Support",
+      "Open Zones"
+    ],
+    "description": "A Space Sim where players explore interconnected regions and unlock traversal abilities. The core twist is that a living market makes resources scarce or abundant, delivering a tactical and expressive experience."
+  },
+  {
+    "id": "game-192",
+    "title": "Atlas Odyssey",
+    "genre": "Action RPG",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Narrative Focus",
+      "Crafting"
+    ],
+    "description": "A Action RPG where players command a specialist squad in grid-based missions. The core twist is that a living market makes resources scarce or abundant, delivering a tense but rewarding experience."
+  },
+  {
+    "id": "game-193",
+    "title": "Atlas Run",
+    "genre": "Tactical Strategy",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Procedural Levels",
+      "Base Building"
+    ],
+    "description": "A Tactical Strategy where players build, optimize, and automate production lines. The core twist is that a living market makes resources scarce or abundant, delivering a mysterious and atmospheric experience."
+  },
+  {
+    "id": "game-194",
+    "title": "Atlas Citadel",
+    "genre": "Simulation",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Open Zones",
+      "Tactical Combat"
+    ],
+    "description": "A Simulation where players solve environmental puzzles to open new pathways. The core twist is that a living market makes resources scarce or abundant, delivering a strategic and deliberate experience."
+  },
+  {
+    "id": "game-195",
+    "title": "Atlas Drift",
+    "genre": "Metroidvania",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Switch"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Crafting",
+      "Stealth"
+    ],
+    "description": "A Metroidvania where players draft abilities and chain combos to adapt on the fly. The core twist is that a living market makes resources scarce or abundant, delivering a fast and kinetic experience."
+  },
+  {
+    "id": "game-196",
+    "title": "Atlas Frontier",
+    "genre": "Puzzle Adventure",
+    "platforms": [
+      "PC"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Base Building",
+      "Exploration"
+    ],
+    "description": "A Puzzle Adventure where players infiltrate fortified zones using gadgets and disguises. The core twist is that a living market makes resources scarce or abundant, delivering a reflective and story-rich experience."
+  },
+  {
+    "id": "game-197",
+    "title": "Atlas Symphony",
+    "genre": "Roguelike Deckbuilder",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Tactical Combat",
+      "Accessibility Options"
+    ],
+    "description": "A Roguelike Deckbuilder where players scavenge, craft, and fortify a mobile base. The core twist is that a living market makes resources scarce or abundant, delivering a precision-driven experience."
+  },
+  {
+    "id": "game-198",
+    "title": "Atlas Protocol",
+    "genre": "Stealth Action",
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Stealth",
+      "New Game Plus"
+    ],
+    "description": "A Stealth Action where players shape relationships through dialogue and choices. The core twist is that a living market makes resources scarce or abundant, delivering a cozy yet challenging experience."
+  },
+  {
+    "id": "game-199",
+    "title": "Atlas Tide",
+    "genre": "Co-op Survival",
+    "platforms": [
+      "PC",
+      "Switch"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Exploration",
+      "Photo Mode"
+    ],
+    "description": "A Co-op Survival where players chart unmarked territories and discover hidden biomes. The core twist is that a living market makes resources scarce or abundant, delivering a grand and adventurous experience."
+  },
+  {
+    "id": "game-200",
+    "title": "Atlas Spire",
+    "genre": "Narrative Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "tags": [
+      "Cinematic Story",
+      "Accessibility Options",
+      "Skill Trees"
+    ],
+    "description": "A Narrative Adventure where players manage a growing settlement with shifting priorities. The core twist is that a living market makes resources scarce or abundant, delivering a high-stakes and reactive experience."
+  }
+]
